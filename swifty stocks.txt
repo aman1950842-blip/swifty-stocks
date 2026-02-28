@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>General Store Website</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; }
+        header { background: #333; color: #fff; padding: 10px; text-align: center; }
+        .container { background: #fff; padding: 20px; border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f8f8f8; }
+        .footer { margin-top: 30px; text-align: center; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>[swifty stocks]</h1>
+    <p>Har tarah ka saman, uchit daam par!</p>
+</header>
+
+<div class="container">
+    <h2>Hamara Saman (Product List)</h2>
+    <table>
+        <tr>
+            <th>Category</th>
+            <th>Items</th>
+        </tr>
+        <tr>
+            <td>Rashan</td>
+            <td>Chawal, Daal, Aata, Cheeni, Chai Patti</td>
+        </tr>
+        <tr>
+            <td>Dairy</td>
+            <td>Doodh, Dahi, Paneer, Butter</td>
+        </tr>
+        <tr>
+            <td>Snacks</td>
+            <td>Biscuit, Namkeen, Cold Drinks</td>
+        </tr>
+    </table>
+
+    <h3>Sampark Karein (918528626646)</h3>
+    <p>📍 Address: [marydpatti bhadohi]</p>
+    <p>📞 Phone: [918528626646]</p>
+</div>
+
+<div class="footer">
+    <p>Home Delivery Available - Call us today!</p>
+</div>
+
+</body>
+</html>
